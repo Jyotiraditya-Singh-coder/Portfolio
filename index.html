@@ -1,49 +1,41 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | Jyotiraditya Singh</title>
-    <link rel="stylesheet" href="style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="icon" type="image/png" href="logo.png">
-</head>
-
-<body>
-    <header class="header">
-        <a href="index.html" class="logo">Jyotiraditya<span> Singh</span></a>
-        <div class="menu-toggle" onclick="toggleMenu()">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-        <nav class="navbar" id="navbar">
-            <a href="index.html" class="active">Home</a>
-            <a href="about.html">About</a>
-            <a href="projects.html">Projects</a>
-            <a href="Portfolio.html">Skills</a>
-            <a href="Portfolio.html?scrollTo=contact">Contact</a>
-        </nav>
-    </header>
-    <section class="home">
-        <div class="home-contact">
-            <h1>Hi, I'm <span>Jyotiraditya Singh</span></h1>
-            <h3>Full Stack Developer</h3>
-            <p>I am a passionate full stack developer with expertise in creating modern web applications. I love solving
-                complex problems and building innovative solutions that make a difference.</p>
-            <div class="btn">
-                <a href="about.html">About Me</a>
-                <a href="projects.html">My Work</a>
-            </div>
-          
-        </div>
-    </section>
-    <script src="pscript.js"></script>
-</body>
-
+<!doctype html>
+<html lang="en" class="dark" data-theme="fusion" data-grid="dots">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';"
+    />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#06060d" />
+    <title>Jyotiraditya Singh — Full Stack, AI &amp; Creative Web Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Jyotiraditya Singh — Full Stack Developer, AI & Workflow Automation Architect, and Creative WebGL Engineer."
+    />
+    <link rel="canonical" href="https://jyotiraditya-singh-coder.github.io/Portfolio/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jyotiraditya Singh — Full Stack, AI & Creative Web Engineer" />
+    <meta
+      property="og:description"
+      content="Full-stack systems, AI microservices, workflow automation, and interactive WebGL engineering built with Lenis, Vanta.js, GSAP, and Three.js."
+    />
+    <meta property="og:url" content="https://jyotiraditya-singh-coder.github.io/Portfolio/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Jyotiraditya Singh — Full Stack, AI & Creative Web Engineer" />
+    <link rel="icon" type="image/png" href="./logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#06060d] text-slate-100 antialiased selection:bg-violet-500/30 selection:text-amber-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
